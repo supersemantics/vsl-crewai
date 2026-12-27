@@ -21,6 +21,7 @@ What changed in each release, and why. Newest first.
 - **Several gates per tool**, in order, first denial wins; accepts the `(name, gate)` pairs
   `Specification.compile()` returns.
 - **vsl-core 0.6.** A rule must return `True` or `False`, checked with `require_bool`.
+- **Demo.** `demo/` runs one support crew without and with VSL and writes `COMPARISON.md`.
 
 Tested against crewai 1.15.55 and vsl-core 0.6.0 on Python 3.10 and 3.13, and against crewai 1.15.30
 and 1.15.45 on Python 3.12. CrewAI 1.15.10 does not let a hook stop a run.

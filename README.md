@@ -89,6 +89,15 @@ VSLToolGate({"issue_refund": [cap_gate, budget_gate], "email_customer": recipien
 
 Tool names are matched the way CrewAI presents them to the model, so `"Issue Refund"`, `"issueRefund"` and `"issue_refund"` are the same tool. If an agent has two tools of the same name, CrewAI calls the second `issue_refund_2`; it gets the same gates.
 
+## See the difference
+
+[`demo/`](demo/) runs the same customer support crew twice, without VSL and with it, on five customer messages. Without VSL it pays out $1,105 it should not have and emails one customer's order to a stranger. With VSL those four calls are stopped before they run, and the ordinary refund still goes through. [Read the comparison](demo/COMPARISON.md), or run it with no model key:
+
+```bash
+pip install -e ".[dev]"
+python demo/compare.py
+```
+
 ## Installing and removing the gate
 
 CrewAI's tool hooks belong to the process, not to a crew. An installed gate covers its tools in every crew and agent in the process, including coworkers that work is delegated to.
@@ -189,7 +198,7 @@ pip install -e ".[dev]"
 pytest
 ```
 
-The tests need no model key: `tests/test_real_crew.py` and `tests/test_spec.py` drive a real CrewAI crew with a scripted model.
+The tests need no model key: `tests/test_real_crew.py` and `tests/test_spec.py` drive a real CrewAI crew with a scripted model. `demo/test_demo.py` checks the demo.
 
 ## License
 
