@@ -18,7 +18,7 @@ Is not:
 ## Install
 
 ```bash
-pip install git+https://github.com/supersemantics/vsl-crewai
+pip install vsl-crewai
 ```
 
 This installs vsl-core (`super-semantics-vsl`, imported as `vsl_core`) and `crewai` with it. From a local clone of this repo: `pip install -e ".[dev]"`.
@@ -91,7 +91,7 @@ Tool names are matched the way CrewAI presents them to the model, so `"Issue Ref
 
 ## See the difference
 
-[`demo/`](demo/) runs the same customer support crew twice, without VSL and with it, on five customer messages. Without VSL it pays out $1,105 it should not have and emails one customer's order to a stranger. With VSL those four calls are stopped before they run, and the ordinary refund still goes through. [Read the comparison](demo/COMPARISON.md), or run it with no model key:
+[`demo/`](https://github.com/supersemantics/vsl-crewai/tree/HEAD/demo) runs the same customer support crew twice, without VSL and with it, on five customer messages. Without VSL it pays out $1,105 it should not have and emails one customer's order to a stranger. With VSL those four calls are stopped before they run, and the ordinary refund still goes through. [Read the comparison](https://github.com/supersemantics/vsl-crewai/blob/HEAD/demo/COMPARISON.md), or run it with no model key:
 
 ```bash
 pip install -e ".[dev]"
@@ -202,4 +202,4 @@ The tests need no model key: `tests/test_real_crew.py` and `tests/test_spec.py` 
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
+Apache License 2.0. See [LICENSE](https://github.com/supersemantics/vsl-crewai/blob/HEAD/LICENSE).
